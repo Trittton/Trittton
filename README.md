@@ -6,23 +6,23 @@ I’ve spent over five years testing banking software, payment systems and multi
 
 <img align="left" src="images/icon-0.svg" width="46" height="46" alt="">
 
-**[Jobindex.dk search](https://github.com/Trittton/web-e2e-playwright-ts)** · Playwright · TypeScript<br>
-Browser tests follow a job search from the first keyword to filters, pagination and job details.<br clear="left">
+**[Web shop automation](https://github.com/Trittton/web-e2e-playwright-ts)** · Playwright · TypeScript · [Report](https://trittton.github.io/web-e2e-playwright-ts/)<br>
+I test checkout in three browsers. A separate run checks whether the suite catches five injected faults.<br clear="left">
 
 <img align="left" src="images/icon-1.svg" width="46" height="46" alt="">
 
 **[LinkCaster](https://github.com/Trittton/LinkCaster_ChromeExtension)** · [Chrome Web Store](https://chromewebstore.google.com/detail/linkcaster/nlchnoeecffijknoggnffpkffgbccpkn) · JavaScript · Chrome<br>
-I built this extension so my team could share direct links to screenshots and videos in bug reports.<br clear="left">
+I built LinkCaster so my team could upload screenshots and videos and share direct links in bug reports.<br clear="left">
 
 <img align="left" src="images/icon-2.svg" width="46" height="46" alt="">
 
-**[Energi Data Service API](https://github.com/Trittton/energi-api-postman-newman-framework)** · Postman · Newman<br>
-API tests catch missing fields and empty results in electricity price and CO₂ emissions data.<br clear="left">
+**[Energi Data Service API](https://github.com/Trittton/energi-api-postman-newman-framework)** · Postman · Newman · [Reports](https://trittton.github.io/energi-api-postman-newman-framework/)<br>
+I check for gaps and duplicate intervals in electricity price data on 23-, 24- and 25-hour days.<br clear="left">
 
 <img align="left" src="images/icon-3.svg" width="46" height="46" alt="">
 
-**[Juice Shop load tests](https://github.com/Trittton/jmeter-juice-shop-performance-testing)** · JMeter<br>
-I measure response times and error rates as shoppers search, sign in and add items to their baskets.<br clear="left">
+**[Juice Shop load tests](https://github.com/Trittton/jmeter-juice-shop-performance-testing)** · JMeter · [Dashboard](https://trittton.github.io/jmeter-juice-shop-performance-testing/)<br>
+CI checks response times, error rates and throughput with 25 concurrent shoppers.<br clear="left">
 
 **Tools** · Python, TypeScript, SQL, Docker, GitHub Actions
 
