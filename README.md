@@ -1,4 +1,4 @@
-![A coastal bridge at sunset](images/bridge.svg)
+![A small spacecraft above a pixel art forest](images/cover.svg)
 
 # QA Automation Engineer
 
