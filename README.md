@@ -1,4 +1,4 @@
-![A small spacecraft above a pixel art forest](images/cover.svg)
+![A pixel rocket rises over a forest as a shooting star falls](images/orbit.svg)
 
 # QA Automation Engineer
 
